@@ -4,6 +4,12 @@
 
 # Changelog
 
+## Unreleased
+
+- The license is now stated consistently as GPL version 2 or any later version (GPL-2.0-or-later)
+- Added the GPLv2 license text as `LICENSE` in the addon root folder
+- Removed the GPL text files from the `Docs` folder
+
 ## v1.55.00 - 2026-12-01
 - TOC update to support WoW 12.1.7
 
